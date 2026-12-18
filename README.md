@@ -1,28 +1,42 @@
 <div align="center">
 
-# M Arinal Haq
-
-### Internet Engineering Technology Student · Politeknik Negeri Lampung
-
-**Frontend Development · Backend Integration · Networking & Cloud**
+![M Arinal Haq — Developer Portfolio](https://raw.githubusercontent.com/arinalhaq1234/arinalhaq1234/master/assets/profile-banner.svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/m-arinal-haq-a2753037b)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Featured%20Projects-7048E8?style=for-the-badge&logo=github&logoColor=white)](#featured-projects)
 
 </div>
 
 ## About Me
 
-I am an Internet Engineering Technology student who enjoys building digital products that connect user interfaces, APIs, and real-world systems. My interests include frontend development, backend services, computer networking, and cloud computing.
-
-I learn by building team projects, integrating services, and testing how the pieces work together.
+I'm an Internet Engineering Technology student at **Politeknik Negeri Lampung**. I enjoy connecting intuitive interfaces with backend APIs and real-world systems. My current focus is frontend development, supported by experience in backend integration, networking, cloud, and IoT projects.
 
 ## Featured Projects
 
-| Project | Focus | What it does |
-| :--- | :--- | :--- |
-| [Curhat.in](https://github.com/arinalhaq1234/Curhat.in) | Backend & AI Integration | Mobile journaling application with AI-assisted emotional support using Django REST Framework, React Native, and Gemini. |
-| [PM-TRAVEL](https://github.com/kristiandwiputra/PM-TRAVEL) | Web Development & IoT | Vehicle tracking prototype that brings GPS telemetry and ETA predictions into a web dashboard. |
-| [Smart Automatic Roof Control](https://github.com/arinalhaq1234/projet-kanopi-otomatis-semester3) | IoT Development | Automatic canopy prototype using a rain sensor and MQTT communication. |
+### 01 · [Curhat.in](https://github.com/arinalhaq1234/Curhat.in)
+**Backend & AI Integration** · Mobile application
+
+A journaling app that connects users to AI-assisted emotional support. The backend uses Django REST Framework and Gemini, with a React Native interface.
+
+Django REST Framework · React Native · Gemini · PostgreSQL
+
+---
+
+### 02 · [PM-TRAVEL](https://github.com/kristiandwiputra/PM-TRAVEL)
+**Web Development** · Vehicle tracking & ETA
+
+A travel vehicle monitoring prototype that connects GPS telemetry to a web dashboard and estimated arrival times.
+
+GPS · MQTT · Web Dashboard · Machine Learning
+
+---
+
+### 03 · [Smart Automatic Roof Control](https://github.com/arinalhaq1234/projet-kanopi-otomatis-semester3)
+**IoT Development** · Connected hardware
+
+An automatic canopy prototype that responds to rain sensor readings and communicates through MQTT.
+
+Arduino · IoT · MQTT · C++
 
 ## Technical Toolkit
 
@@ -47,6 +61,4 @@ I learn by building team projects, integrating services, and testing how the pie
 
 ## Let's Connect
 
-I am interested in collaborating on student projects and opportunities to grow in software development and networking.
-
-[LinkedIn](https://www.linkedin.com/in/m-arinal-haq-a2753037b) · [GitHub](https://github.com/arinalhaq1234)
+I'm interested in collaborating on student projects and growing through software development opportunities. Connect with me on [LinkedIn](https://www.linkedin.com/in/m-arinal-haq-a2753037b).
